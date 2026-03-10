@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Mahkame! 👋
 
-<!--
-**mahkame-majdi/mahkame-majdi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Master's student in **International Tourism Management** at FH Westküste, Germany, focused on the intersection of **Tourism Operations** and **Technical Implementation**.
 
-Here are some ideas to get you started:
+### 🛠 What I do:
+- **Travel-Tech Systems**: Building logic-based inventory and booking engines.
+- **Infrastructure**: Managing e-commerce and web systems (WordPress, JS, Technical SEO).
+- **Operations**: Optimizing digital workflows to bridge the gap between business and technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📁 Featured Project:
+**[Travel Inventory & Integration Engine](https://github.com/mahkame-majdi/Travel-Inventory-Integration-Engine)**
+*A specialized tool for real-time inventory management in the travel industry.*
+
+---
+📍 Based in Heide, Germany | 📧 mahkame.majdi@gmail.com
